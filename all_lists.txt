@@ -1,6 +1,9 @@
 
+<<<<<<< HEAD
 ## c&c servers
 ## fake domains (aitm)
+=======
+>>>>>>> d38d8a4 (added itch.io to whitelist)
 ## litelm hack
 ## resolved ip (parking)
 ## smb c2/exfil ips
@@ -26,7 +29,7 @@
 /www/media/afr.php
 /www/media/asyncspc.php
 /www/media/script.php
-0----q.tumblr.com
+0----q.trmblr.com
 0--liamariejohnson--0.nedrobin.net
 0-0-adult-superstore.com
 0-0-gc-007dam1l40se01-1.gbc.criteo.com
@@ -140831,6 +140834,7 @@ analytics.crea.ca
 analytics.creem.com
 analytics.crowdkeep.com
 analytics.crownblockdallas.com
+analytics.cube-digital.media
 analytics.cyrillus.be
 analytics.cyrillus.ch
 analytics.cyrillus.com
@@ -154836,6 +154840,7 @@ api-eu.adsymptotic.com
 api-eu.bidmachine.io
 api-eu.cleverpush.com
 api-eu.gameanalytics.com
+api-eu.mixpanel.com
 api-eu1.hubapi.com
 api-exc.hiaiabc.com
 api-exp.dfs.uk
@@ -154865,6 +154870,7 @@ api-googles.com
 api-h.outgrow.co
 api-hotmart-tracking-manager.hotmart.com
 api-hw.adxplay.com
+api-iam.intercom.io
 api-id.cdo.heytapmobile.com
 api-id.game.heytapmobi.com
 api-id.game.heytapmobile.com
@@ -323237,6 +323243,7 @@ carbodyrepairswestsussex.com
 carbohydratebuffetwatches.com
 carbomolco.pro
 carbon-bonsai-621.appspot.com
+carbon-cdn.ccgateway.net
 carbon-chems.com
 carbon-vertrieb.com
 carbon38.com
@@ -335077,6 +335084,7 @@ cdn1.analporn.cc
 cdn1.animehentaivideos.xxx
 cdn1.animehentaivideos.xxx.asus
 cdn1.anondns.net
+cdn1.anonymised.io
 cdn1.arabxl.com
 cdn1.asian-porn-videos.com
 cdn1.asianporn24.com
@@ -442264,6 +442272,7 @@ d-can.youtheory.com
 d-cem.com
 d-ceramic.ru
 d-class-personnel-9837.tumblr.com
+d-code.liadm.com
 d-codepages.com
 d-collect.jennifersoft.com
 d-collector.jennifersoft.com
@@ -444764,6 +444773,7 @@ d883e0249b.com
 d88616f13ff24718a9a60a83d19c63e1.fp.measure.office.com
 d8881.win
 d890342p.beget.tech
+d8921cfcafc74fc4adae3464c30acaac.js.ubembed.com
 d894a1d400.com
 d899.webazilla.com
 d89bb76eeb804279a492614ced941372.fp.measure.office.com
@@ -451866,6 +451876,7 @@ dark.ravaking.xyz
 dark.supemn.shop
 dark.video
 dark.zanax6aa1.ru
+dark2web.com.onion
 dark426poison.tumblr.com
 dark95xxx.tumblr.com
 darkadult.net
@@ -516912,6 +516923,7 @@ e.blitz.bg
 e.bondagevalley.cc
 e.cdngeek.com
 e.channelexco.com
+e.clarity.ms
 e.cloudsecurityalliance.org
 e.coka.la
 e.comedycentralporn.com
@@ -524355,6 +524367,7 @@ edge.truist.com
 edge.truistmomentum.com
 edge.truistsecurities.com
 edge.tt.omtrdc.net
+edge.venatusmedia.com
 edge.virginplus.ca
 edge.vironafashion.com
 edge.vr.de
@@ -616220,6 +616233,7 @@ fkz.cruiseszip.biz
 fkzlot.giftmind.shop
 fkzmvsmbnblvu.life
 fkzoptometrists.co.za
+fl-cdn2.contentabc.com
 fl-nit.tumblr.com
 fl-postaoffice.com
 fl.7s9r.ir
@@ -625549,7 +625563,6 @@ forms.fidelity.ca
 forms.fircosoft.com
 forms.fitchratings.com
 forms.flightglobal.com
-forms.gle
 forms.gocardless.com
 forms.goepson.com
 forms.gov
@@ -663039,6 +663052,7 @@ furplay.net
 furpolksa.ikwb.com
 furporno.shop
 furr-footpaw-fetish.tumblr.com
+furr34.com
 furrealmen.tumblr.com
 furrer.000webhostapp.com
 furrgayiff117.tumblr.com
@@ -663096,7 +663110,6 @@ furry.cc
 furry.cool
 furry.reactor.cc
 furry.science
-furry34.com
 furry3549.tumblr.com
 furry8000.de
 furryaiporn.love
@@ -700322,6 +700335,7 @@ geo.netsupportsoftware.com
 geo.ngtv.io
 geo.perezhilton.com
 geo.play.it
+geo.privacymanager.io
 geo.query.yahoo.com
 geo.settings-win.data.microsoft.com.akadns.net
 geo.settings.data.microsoft.com.akadns.net
@@ -718655,6 +718669,7 @@ go.aero.com
 go.aerocompact.com
 go.aerzen-usa.com
 go.afa.org
+go.affec.tv
 go.affiliatesleague.com
 go.affiliatetakeover.com
 go.affiliationcloud.com
@@ -760514,6 +760529,7 @@ hb.omtrdc.netespndotcom.tt.omtrdc.net
 hb.tt.omtrdc.net
 hb.undertone.com
 hb.vhsrv.com
+hb.vntsm.com
 hb.wi9ik.ru
 hb.yahoo.net
 hb.yu5k.ru
@@ -855115,6 +855131,7 @@ ipv5da.us.gbc.criteo.com
 ipv6-api.iproyal.com
 ipv6-api.pawns.app
 ipv6-gay.pages.dev
+ipv6-survey.frumentum.nl
 ipv6-wildcard.applovin.com.edgekey.net
 ipv6.103-98-213-116.cprapid.com
 ipv6.103-98-213-203.cprapid.com
@@ -894580,6 +894597,7 @@ k.c-01e.ru
 k.c646a.ru
 k.calledelregalo.es
 k.cdn-748.ru
+k.clarity.ms
 k.cocooncenter.com
 k.cpc-8-u.ru
 k.cryptobase.icu
@@ -924521,6 +924539,7 @@ link.roomaters.com
 link.roveworld.xyz
 link.ru
 link.rubicon.com
+link.rubiconproject.com
 link.ruhgu.com
 link.saba.edu
 link.saganworks.com
@@ -996951,6 +996970,10 @@ o403-fed.gbc.criteo.com
 o4089.marbletug.ru
 o40d17vln.com
 o44e59aio5jk9q.org
+o4507529654173696.ingest.de.sentry.io
+o4508211284606976.ingest.us.sentry.io
+o4509816303976448.ingest.us.sentry.io
+o4511504952786944.ingest.us.sentry.io
 o45vbngfupiq2u6qyxl.cfd
 o46.843.mytemp.website
 o4brb-iiaaa-aaaaj-qnnfq-cai.icp0.io
@@ -1025230,6 +1025253,7 @@ p.bvqu-7.ru
 p.c34uu.ru
 p.cab.ua
 p.circaworks.com
+p.clarity.ms
 p.classroombookings.com
 p.codio.com
 p.connorgp.com
@@ -1030954,6 +1030978,7 @@ pazyre.kleszcze.ru.com
 pazzenovel.pro
 pb-hofmann-es.eulerian.net
 pb-hofmann-pt.eulerian.net
+pb-ing-02.ccgateway.net
 pb.adriver.ru
 pb.bi.gitv.tv
 pb.com
@@ -1048956,6 +1048981,7 @@ proboxingfans.com
 probtc.org
 probtn.com
 proc-dotgov.us
+proc.ad.cpe.dotomi.com
 procadiffr.pro
 procainsip.pro
 procalotti.pro
@@ -1054207,6 +1054233,7 @@ puzzlingearwig.pro
 puzzlingfall.com
 puzzlingfoxhound.pro
 pv-telegrem.top
+pv-track.venatus.com
 pv.2f8-2.ru
 pv.3e7u.ru
 pv.5sv1g.ru
@@ -1079466,6 +1079493,7 @@ s.loman.ai
 s.lybrae.nl
 s.madamegermaine.com
 s.magikflame.com
+s.magsrv.com
 s.makolper.com
 s.maldex.be
 s.mannabag.it
@@ -1079530,6 +1079558,7 @@ s.opti-digital.com
 s.optidigital.com
 s.oralblow.com
 s.orangeville.com
+s.orbsrv.com
 s.osann.de
 s.ourwindsor.ca
 s.outreachmagic.io
@@ -1086679,6 +1086708,7 @@ scrippshgtvnew.hgtv.com
 scrippshgtvpro.112.2o7.net
 scrippsrecipezaar.112.2o7.net
 script-ad.mobadme.jp
+script-api.ccgateway.net
 script-bd.baixing.net
 script-hotjar.com
 script-sh.d2cdm.jp
@@ -1086709,6 +1086739,7 @@ scriptonit-tickets.com
 scriptproxy.pie.net.pk
 scripts-ads.s3.ir-thr-at1.arvanstorage.com
 scripts-repo.reelevant.com
+scripts.clarity.ms
 scripts.cleverwebserver.com
 scripts.dadata.com.br
 scripts.host.bannerflow.com
@@ -1086720,6 +1086751,7 @@ scripts.mrpiracy.xyz
 scripts.opti-digital.com
 scripts.psyma.com
 scripts.simpleanalyticscdn.com
+scripts.snigelweb.com
 scripts.static-od.com
 scripts.stay22.com
 scripts.webcontentassessor.com
@@ -1088330,6 +1088362,7 @@ secure.care5alea.com
 secure.cart8draw.com
 secure.cast9half.com
 secure.cavy9soho.com
+secure.cdn.fastclick.net
 secure.check.beautyestetique24.com
 secure.check.beautypro365.com
 secure.check.fitstore365.com
@@ -1129410,6 +1129443,7 @@ static.altavara.co
 static.altitudemarketing.com
 static.ammoland.com
 static.analytics.nativeads.com
+static.anonymised.io
 static.anyclip-media.com
 static.applixir.com
 static.aqua-adserver.com
@@ -1139992,6 +1140026,7 @@ sync.bk128.com
 sync.bruno.wine
 sync.clearnview.com
 sync.colossusssp.com
+sync.crwdcntrl.net
 sync.da.us.gbc.criteo.com
 sync.dareck.it.com
 sync.fox.com
@@ -1182199,6 +1182234,7 @@ umami.aigenerations.net
 umami.askrella.de
 umami.eu.org
 umami.flixer.su
+umami.frumentum.nl
 umami.heroku.uk
 umami.is
 umami.nordiskehandel.cloud
@@ -1186315,6 +1186351,7 @@ us-ad-lgsmartad-com.aws-prd.net
 us-ads.gbc.criteo.com
 us-affiliate.gbc.criteo.com
 us-amrkps.com
+us-assets.i.posthog.com
 us-auth-robinhod.webflow.io
 us-bank-cancel-transaction.com
 us-battie.net
@@ -1195532,6 +1195569,7 @@ v3xhp9zxu5i.top
 v4-ag.gbc.criteo.com
 v4.2s84d.ru
 v4.3jw5u.ru
+v4.ipv6-survey.frumentum.nl
 v4.kd-50.ru
 v4.pav3.ru
 v4.tt.omtrdc.net
@@ -1197159,6 +1197197,7 @@ vc-openai.apmen.cn
 vc-safetys.org
 vc.5-rt.ru
 vc.ad.lgsmartad.com
+vc.hotjar.io
 vc.kunwersachdev.com
 vc.rogosie4.ru
 vc.rompishvariola.com
@@ -1197210,6 +1197249,7 @@ vceconom.whamprot.site
 vcegpu.libas.com.tr
 vcegsisugrwd.bid
 vceilinichego.ru
+vceiulduuzdlisqfmdmd.supabase.co
 vcej.zizilove.ru.com
 vcejwt.omneo.ru.com
 vcejxz.interiors.fr
@@ -1215211,6 +1215251,7 @@ widget.faphouse.com
 widget.fr3.eu.criteo.com
 widget.golfscape.com
 widget.headlines.pw
+widget.intercom.io
 widget.jp2.as.criteo.com
 widget.justwatch.com
 widget.kes.gbc.criteo.com

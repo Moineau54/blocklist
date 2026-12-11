@@ -1,4 +1,9 @@
 
+<<<<<<< HEAD
+=======
+
+! loveofchildren.ru
+>>>>>>> d38d8a4 (added itch.io to whitelist)
 ||100freezooclubs.club^$important
 ||100freezooclubs.pics^$important
 ||10chanxx.top^$important
@@ -1315,6 +1320,7 @@
 ||forum.fetishxxx.org^$important
 ||forum.map-union.org^$important
 ||forum.xnxx.com/threads/beastiality.321916/^$important
+||forum.zoophilia.chat^$important
 ||forumzoone.org^$important
 ||forumzoophile.c.la^$important
 ||fotosdezoofilia.webcindario.com^$important
@@ -3495,6 +3501,7 @@
 ||youporn.zoosexmovie.shop^$important
 ||yourmodels.bz^$important
 ||yoursquirting.com^$important
+||youtube.com/@proudzoosexual6972^$important
 ||youtube.com/user/zetaverein^$important
 ||youx.allzoomovies.shop^$important
 ||youx.animalporntv.shop^$important
@@ -3508,6 +3515,7 @@
 ||youx.zoofuckfree.shop^$important
 ||youyoungporn.com^$important
 ||ytm.al^$important
+||z.zoophilia.chat^$important
 ||z00.rocks^$important
 ||z00.rocks.net^$important
 ||z00.world^$important
@@ -3767,6 +3775,7 @@
 ||zoophilia-porn.com^$important
 ||zoophilia-sex.com^$important
 ||zoophilia-story.info^$important
+||zoophilia.chat^$important
 ||zoophilia.club^$important
 ||zoophilia.cozoophilia.org^$important
 ||zoophilia.me^$important

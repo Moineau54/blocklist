@@ -26,7 +26,7 @@
 ||/www/media/afr.php^$important
 ||/www/media/asyncspc.php^$important
 ||/www/media/script.php^$important
-||0----q.tumblr.com^$important
+||0----q.trmblr.com^$important
 ||0--liamariejohnson--0.nedrobin.net^$important
 ||0-0-adult-superstore.com^$important
 ||0-0-gc-007dam1l40se01-1.gbc.criteo.com^$important
@@ -140831,6 +140831,7 @@
 ||analytics.creem.com^$important
 ||analytics.crowdkeep.com^$important
 ||analytics.crownblockdallas.com^$important
+||analytics.cube-digital.media^$important
 ||analytics.cyrillus.be^$important
 ||analytics.cyrillus.ch^$important
 ||analytics.cyrillus.com^$important
@@ -154836,6 +154837,7 @@
 ||api-eu.bidmachine.io^$important
 ||api-eu.cleverpush.com^$important
 ||api-eu.gameanalytics.com^$important
+||api-eu.mixpanel.com^$important
 ||api-eu1.hubapi.com^$important
 ||api-exc.hiaiabc.com^$important
 ||api-exp.dfs.uk^$important
@@ -154865,6 +154867,7 @@
 ||api-h.outgrow.co^$important
 ||api-hotmart-tracking-manager.hotmart.com^$important
 ||api-hw.adxplay.com^$important
+||api-iam.intercom.io^$important
 ||api-id.cdo.heytapmobile.com^$important
 ||api-id.game.heytapmobi.com^$important
 ||api-id.game.heytapmobile.com^$important
@@ -323237,6 +323240,7 @@
 ||carbohydratebuffetwatches.com^$important
 ||carbomolco.pro^$important
 ||carbon-bonsai-621.appspot.com^$important
+||carbon-cdn.ccgateway.net^$important
 ||carbon-chems.com^$important
 ||carbon-vertrieb.com^$important
 ||carbon38.com^$important
@@ -335077,6 +335081,7 @@
 ||cdn1.animehentaivideos.xxx^$important
 ||cdn1.animehentaivideos.xxx.asus^$important
 ||cdn1.anondns.net^$important
+||cdn1.anonymised.io^$important
 ||cdn1.arabxl.com^$important
 ||cdn1.asian-porn-videos.com^$important
 ||cdn1.asianporn24.com^$important
@@ -442264,6 +442269,7 @@
 ||d-cem.com^$important
 ||d-ceramic.ru^$important
 ||d-class-personnel-9837.tumblr.com^$important
+||d-code.liadm.com^$important
 ||d-codepages.com^$important
 ||d-collect.jennifersoft.com^$important
 ||d-collector.jennifersoft.com^$important
@@ -444764,6 +444770,7 @@
 ||d88616f13ff24718a9a60a83d19c63e1.fp.measure.office.com^$important
 ||d8881.win^$important
 ||d890342p.beget.tech^$important
+||d8921cfcafc74fc4adae3464c30acaac.js.ubembed.com^$important
 ||d894a1d400.com^$important
 ||d899.webazilla.com^$important
 ||d89bb76eeb804279a492614ced941372.fp.measure.office.com^$important
@@ -451866,6 +451873,7 @@
 ||dark.supemn.shop^$important
 ||dark.video^$important
 ||dark.zanax6aa1.ru^$important
+||dark2web.com.onion^$important
 ||dark426poison.tumblr.com^$important
 ||dark95xxx.tumblr.com^$important
 ||darkadult.net^$important
@@ -516912,6 +516920,7 @@
 ||e.bondagevalley.cc^$important
 ||e.cdngeek.com^$important
 ||e.channelexco.com^$important
+||e.clarity.ms^$important
 ||e.cloudsecurityalliance.org^$important
 ||e.coka.la^$important
 ||e.comedycentralporn.com^$important
@@ -524355,6 +524364,7 @@
 ||edge.truistmomentum.com^$important
 ||edge.truistsecurities.com^$important
 ||edge.tt.omtrdc.net^$important
+||edge.venatusmedia.com^$important
 ||edge.virginplus.ca^$important
 ||edge.vironafashion.com^$important
 ||edge.vr.de^$important
@@ -616220,6 +616230,7 @@
 ||fkzlot.giftmind.shop^$important
 ||fkzmvsmbnblvu.life^$important
 ||fkzoptometrists.co.za^$important
+||fl-cdn2.contentabc.com^$important
 ||fl-nit.tumblr.com^$important
 ||fl-postaoffice.com^$important
 ||fl.7s9r.ir^$important
@@ -625549,7 +625560,6 @@
 ||forms.fircosoft.com^$important
 ||forms.fitchratings.com^$important
 ||forms.flightglobal.com^$important
-||forms.gle^$important
 ||forms.gocardless.com^$important
 ||forms.goepson.com^$important
 ||forms.gov^$important
@@ -626481,6 +626491,7 @@
 ||forum.yagaya-baba.ru^$important
 ||forum.yobt.com^$important
 ||forum.zannn.top^$important
+||forum.zoophilia.chat^$important
 ||forum.zuvio.com.tw^$important
 ||forum2.net^$important
 ||forum21.net^$important
@@ -663038,6 +663049,7 @@
 ||furpolksa.ikwb.com^$important
 ||furporno.shop^$important
 ||furr-footpaw-fetish.tumblr.com^$important
+||furr34.com^$important
 ||furrealmen.tumblr.com^$important
 ||furrer.000webhostapp.com^$important
 ||furrgayiff117.tumblr.com^$important
@@ -663095,7 +663107,6 @@
 ||furry.cool^$important
 ||furry.reactor.cc^$important
 ||furry.science^$important
-||furry34.com^$important
 ||furry3549.tumblr.com^$important
 ||furry8000.de^$important
 ||furryaiporn.love^$important
@@ -700321,6 +700332,7 @@
 ||geo.ngtv.io^$important
 ||geo.perezhilton.com^$important
 ||geo.play.it^$important
+||geo.privacymanager.io^$important
 ||geo.query.yahoo.com^$important
 ||geo.settings-win.data.microsoft.com.akadns.net^$important
 ||geo.settings.data.microsoft.com.akadns.net^$important
@@ -718654,6 +718666,7 @@
 ||go.aerocompact.com^$important
 ||go.aerzen-usa.com^$important
 ||go.afa.org^$important
+||go.affec.tv^$important
 ||go.affiliatesleague.com^$important
 ||go.affiliatetakeover.com^$important
 ||go.affiliationcloud.com^$important
@@ -760513,6 +760526,7 @@
 ||hb.tt.omtrdc.net^$important
 ||hb.undertone.com^$important
 ||hb.vhsrv.com^$important
+||hb.vntsm.com^$important
 ||hb.wi9ik.ru^$important
 ||hb.yahoo.net^$important
 ||hb.yu5k.ru^$important
@@ -855114,6 +855128,7 @@
 ||ipv6-api.iproyal.com^$important
 ||ipv6-api.pawns.app^$important
 ||ipv6-gay.pages.dev^$important
+||ipv6-survey.frumentum.nl^$important
 ||ipv6-wildcard.applovin.com.edgekey.net^$important
 ||ipv6.103-98-213-116.cprapid.com^$important
 ||ipv6.103-98-213-203.cprapid.com^$important
@@ -894579,6 +894594,7 @@
 ||k.c646a.ru^$important
 ||k.calledelregalo.es^$important
 ||k.cdn-748.ru^$important
+||k.clarity.ms^$important
 ||k.cocooncenter.com^$important
 ||k.cpc-8-u.ru^$important
 ||k.cryptobase.icu^$important
@@ -924520,6 +924536,7 @@
 ||link.roveworld.xyz^$important
 ||link.ru^$important
 ||link.rubicon.com^$important
+||link.rubiconproject.com^$important
 ||link.ruhgu.com^$important
 ||link.saba.edu^$important
 ||link.saganworks.com^$important
@@ -996950,6 +996967,10 @@
 ||o4089.marbletug.ru^$important
 ||o40d17vln.com^$important
 ||o44e59aio5jk9q.org^$important
+||o4507529654173696.ingest.de.sentry.io^$important
+||o4508211284606976.ingest.us.sentry.io^$important
+||o4509816303976448.ingest.us.sentry.io^$important
+||o4511504952786944.ingest.us.sentry.io^$important
 ||o45vbngfupiq2u6qyxl.cfd^$important
 ||o46.843.mytemp.website^$important
 ||o4brb-iiaaa-aaaaj-qnnfq-cai.icp0.io^$important
@@ -1025229,6 +1025250,7 @@
 ||p.c34uu.ru^$important
 ||p.cab.ua^$important
 ||p.circaworks.com^$important
+||p.clarity.ms^$important
 ||p.classroombookings.com^$important
 ||p.codio.com^$important
 ||p.connorgp.com^$important
@@ -1030953,6 +1030975,7 @@
 ||pazzenovel.pro^$important
 ||pb-hofmann-es.eulerian.net^$important
 ||pb-hofmann-pt.eulerian.net^$important
+||pb-ing-02.ccgateway.net^$important
 ||pb.adriver.ru^$important
 ||pb.bi.gitv.tv^$important
 ||pb.com^$important
@@ -1048955,6 +1048978,7 @@
 ||probtc.org^$important
 ||probtn.com^$important
 ||proc-dotgov.us^$important
+||proc.ad.cpe.dotomi.com^$important
 ||procadiffr.pro^$important
 ||procainsip.pro^$important
 ||procalotti.pro^$important
@@ -1054206,6 +1054230,7 @@
 ||puzzlingfall.com^$important
 ||puzzlingfoxhound.pro^$important
 ||pv-telegrem.top^$important
+||pv-track.venatus.com^$important
 ||pv.2f8-2.ru^$important
 ||pv.3e7u.ru^$important
 ||pv.5sv1g.ru^$important
@@ -1079465,6 +1079490,7 @@
 ||s.lybrae.nl^$important
 ||s.madamegermaine.com^$important
 ||s.magikflame.com^$important
+||s.magsrv.com^$important
 ||s.makolper.com^$important
 ||s.maldex.be^$important
 ||s.mannabag.it^$important
@@ -1079529,6 +1079555,7 @@
 ||s.optidigital.com^$important
 ||s.oralblow.com^$important
 ||s.orangeville.com^$important
+||s.orbsrv.com^$important
 ||s.osann.de^$important
 ||s.ourwindsor.ca^$important
 ||s.outreachmagic.io^$important
@@ -1086678,6 +1086705,7 @@
 ||scrippshgtvpro.112.2o7.net^$important
 ||scrippsrecipezaar.112.2o7.net^$important
 ||script-ad.mobadme.jp^$important
+||script-api.ccgateway.net^$important
 ||script-bd.baixing.net^$important
 ||script-hotjar.com^$important
 ||script-sh.d2cdm.jp^$important
@@ -1086708,6 +1086736,7 @@
 ||scriptproxy.pie.net.pk^$important
 ||scripts-ads.s3.ir-thr-at1.arvanstorage.com^$important
 ||scripts-repo.reelevant.com^$important
+||scripts.clarity.ms^$important
 ||scripts.cleverwebserver.com^$important
 ||scripts.dadata.com.br^$important
 ||scripts.host.bannerflow.com^$important
@@ -1086719,6 +1086748,7 @@
 ||scripts.opti-digital.com^$important
 ||scripts.psyma.com^$important
 ||scripts.simpleanalyticscdn.com^$important
+||scripts.snigelweb.com^$important
 ||scripts.static-od.com^$important
 ||scripts.stay22.com^$important
 ||scripts.webcontentassessor.com^$important
@@ -1088329,6 +1088359,7 @@
 ||secure.cart8draw.com^$important
 ||secure.cast9half.com^$important
 ||secure.cavy9soho.com^$important
+||secure.cdn.fastclick.net^$important
 ||secure.check.beautyestetique24.com^$important
 ||secure.check.beautypro365.com^$important
 ||secure.check.fitstore365.com^$important
@@ -1129409,6 +1129440,7 @@
 ||static.altitudemarketing.com^$important
 ||static.ammoland.com^$important
 ||static.analytics.nativeads.com^$important
+||static.anonymised.io^$important
 ||static.anyclip-media.com^$important
 ||static.applixir.com^$important
 ||static.aqua-adserver.com^$important
@@ -1139991,6 +1140023,7 @@
 ||sync.bruno.wine^$important
 ||sync.clearnview.com^$important
 ||sync.colossusssp.com^$important
+||sync.crwdcntrl.net^$important
 ||sync.da.us.gbc.criteo.com^$important
 ||sync.dareck.it.com^$important
 ||sync.fox.com^$important
@@ -1182198,6 +1182231,7 @@
 ||umami.askrella.de^$important
 ||umami.eu.org^$important
 ||umami.flixer.su^$important
+||umami.frumentum.nl^$important
 ||umami.heroku.uk^$important
 ||umami.is^$important
 ||umami.nordiskehandel.cloud^$important
@@ -1186314,6 +1186348,7 @@
 ||us-ads.gbc.criteo.com^$important
 ||us-affiliate.gbc.criteo.com^$important
 ||us-amrkps.com^$important
+||us-assets.i.posthog.com^$important
 ||us-auth-robinhod.webflow.io^$important
 ||us-bank-cancel-transaction.com^$important
 ||us-battie.net^$important
@@ -1195531,6 +1195566,7 @@
 ||v4-ag.gbc.criteo.com^$important
 ||v4.2s84d.ru^$important
 ||v4.3jw5u.ru^$important
+||v4.ipv6-survey.frumentum.nl^$important
 ||v4.kd-50.ru^$important
 ||v4.pav3.ru^$important
 ||v4.tt.omtrdc.net^$important
@@ -1197158,6 +1197194,7 @@
 ||vc-safetys.org^$important
 ||vc.5-rt.ru^$important
 ||vc.ad.lgsmartad.com^$important
+||vc.hotjar.io^$important
 ||vc.kunwersachdev.com^$important
 ||vc.rogosie4.ru^$important
 ||vc.rompishvariola.com^$important
@@ -1197209,6 +1197246,7 @@
 ||vcegpu.libas.com.tr^$important
 ||vcegsisugrwd.bid^$important
 ||vceilinichego.ru^$important
+||vceiulduuzdlisqfmdmd.supabase.co^$important
 ||vcej.zizilove.ru.com^$important
 ||vcejwt.omneo.ru.com^$important
 ||vcejxz.interiors.fr^$important
@@ -1215210,6 +1215248,7 @@
 ||widget.fr3.eu.criteo.com^$important
 ||widget.golfscape.com^$important
 ||widget.headlines.pw^$important
+||widget.intercom.io^$important
 ||widget.jp2.as.criteo.com^$important
 ||widget.justwatch.com^$important
 ||widget.kes.gbc.criteo.com^$important
@@ -1235439,6 +1235478,7 @@
 ||youtube.aawe.finance^$important
 ||youtube.channel.video.fim.fimmovie.com^$important
 ||youtube.com.play.channel.mov.moviebis.com^$important
+||youtube.com/@proudzoosexual6972^$important
 ||youtube.com/user/zetaverein^$important
 ||youtube.dwis.onomovie.xyz^$important
 ||youtube.local^$important
@@ -1237138,6 +1237178,7 @@
 ||z.webengage.com^$important
 ||z.wi7id.ru^$important
 ||z.z491l.ru^$important
+||z.zoophilia.chat^$important
 ||z.zousz.com^$important
 ||z0.extreme-dm.com^$important
 ||z00.rocks^$important
@@ -1241749,6 +1241790,7 @@
 ||zoophilia-porn.com^$important
 ||zoophilia-sex.com^$important
 ||zoophilia-story.info^$important
+||zoophilia.chat^$important
 ||zoophilia.club^$important
 ||zoophilia.cozoophilia.org^$important
 ||zoophilia.me^$important
