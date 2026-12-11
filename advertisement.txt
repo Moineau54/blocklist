@@ -1,3 +1,4 @@
+
 ##.ytwadtextimageviewmodelhost.ytwadtextimageviewmodelhostdarkbackground domain=www.youtube.com
 /www/media/afr.php
 /www/media/asyncspc.php

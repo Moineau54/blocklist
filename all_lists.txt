@@ -1,6 +1,9 @@
 
+<<<<<<< HEAD
 ## c&c servers
 ## fake domains (aitm)
+=======
+>>>>>>> d38d8a4 (added itch.io to whitelist)
 ## litelm hack
 ## resolved ip (parking)
 ## smb c2/exfil ips

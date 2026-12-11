@@ -1,4 +1,9 @@
 
+<<<<<<< HEAD
+=======
+
+! loveofchildren.ru
+>>>>>>> d38d8a4 (added itch.io to whitelist)
 ||100freezooclubs.club^$important
 ||100freezooclubs.pics^$important
 ||10chanxx.top^$important
