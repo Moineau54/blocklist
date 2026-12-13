@@ -947451,7 +947451,6 @@
 ||mayo292024.con-ip.com^$important
 ||mayo302024.con-ip.com^$important
 ||mayo31.con-ip.com^$important
-||mayoclinic.org^$important
 ||mayoclinicproceedings.org^$important
 ||mayoelmesdelamosca202422024.duckdns.org^$important
 ||mayogiza.com^$important
