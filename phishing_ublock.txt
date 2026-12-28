@@ -494,7 +494,6 @@
 ||markenapotheker.de^$important
 ||matcheslover.one^$important
 ||matriol.com^$important
-||mayoclinic.org^$important
 ||meddiscovery.digital^$important
 ||meditions.net^$important
 ||medizinbestellen.nl^$important

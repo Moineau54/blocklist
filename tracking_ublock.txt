@@ -109356,6 +109356,7 @@
 ||tagcommander.com^$important
 ||tagcommander.laredoute.be^$important
 ||tagcommander.laredoute.ch^$important
+||tagdelivery.mayoclinic.org^$important
 ||tagespiegel.tt.omtrdc.net^$important
 ||tageswoche.ch^$important
 ||tagger.ope.scmp.com^$important

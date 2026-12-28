@@ -1,9 +1,6 @@
 
-<<<<<<< HEAD
 ## c&c servers
 ## fake domains (aitm)
-=======
->>>>>>> d38d8a4 (added itch.io to whitelist)
 ## litelm hack
 ## resolved ip (parking)
 ## smb c2/exfil ips
@@ -947454,7 +947451,6 @@ mayo006.con-ip.com
 mayo292024.con-ip.com
 mayo302024.con-ip.com
 mayo31.con-ip.com
-mayoclinic.org
 mayoclinicproceedings.org
 mayoelmesdelamosca202422024.duckdns.org
 mayogiza.com

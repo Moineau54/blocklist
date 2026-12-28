@@ -1584,7 +1584,6 @@
 ||max-apprais.com^$important
 ||maxinesamson.top^$important
 ||maxxximoda.ru^$important
-||mayoclinic.org^$important
 ||mebel-arts.com^$important
 ||mebel-ekb.com^$important
 ||mebel-iz-dereva.kiev.ua^$important
